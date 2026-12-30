@@ -153,42 +153,42 @@ Plain table:
 
 <tr>
 
-<th style="text-align:right;">
+<th scope="col" style="text-align:right;">
 
 id
 </th>
 
-<th style="text-align:left;">
+<th scope="col" style="text-align:left;">
 
 name
 </th>
 
-<th style="text-align:right;">
+<th scope="col" style="text-align:right;">
 
 age
 </th>
 
-<th style="text-align:left;">
+<th scope="col" style="text-align:left;">
 
 grade
 </th>
 
-<th style="text-align:right;">
+<th scope="col" style="text-align:right;">
 
 test1_score
 </th>
 
-<th style="text-align:right;">
+<th scope="col" style="text-align:right;">
 
 test2_score
 </th>
 
-<th style="text-align:right;">
+<th scope="col" style="text-align:right;">
 
 final_score
 </th>
 
-<th style="text-align:left;">
+<th scope="col" style="text-align:left;">
 
 registered
 </th>
